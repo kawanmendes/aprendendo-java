@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Meu Site</h2>
+            <ul class="nav-menu">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="../contador/Index.html">Contador</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="content-box">
+            <h1>Bem-vindo! 👋</h1>
+            <p>Esta é a página inicial do projeto.</p>
+            <p>Explore as funcionalidades disponíveis:</p>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h3>🏠 Home</h3>
+                    <p>Você está aqui!</p>
+                </div>
+                <div class="card" onclick="window.location.href='../contador/Index.html'">
+                    <h3>🔢 Contador</h3>
+                    <p>Clique para acessar o contador interativo</p>
+                    <button class="btn">Ir para Contador</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

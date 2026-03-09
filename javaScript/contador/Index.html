@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Meu Site</h2>
+            <ul class="nav-menu">
+                <li><a href="../home/home.html">Home</a></li>
+                <li><a href="Index.html" class="active">Contador</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="content-box">
+            <h1>Contador Interativo</h1>
+            
+            <div class="contador-box">
+                <h2 id="contador">0</h2>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-success" onclick="aumentar()">➕ Aumentar</button>
+                <button class="btn btn-danger" onclick="diminuir()">➖ Diminuir</button>
+                <button class="btn btn-warning" onclick="zerar()">🔄 Resetar</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
